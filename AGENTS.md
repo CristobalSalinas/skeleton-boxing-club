@@ -22,7 +22,25 @@ Landing page informativa para un club de boxeo. Muestra filosofía, integrantes,
 - Composables en `useNombre.ts`
 - Props tipadas con TypeScript interfaces
 
-### Archivos de Referencia
+### Design System - Iron & Marrow
+**OBLIGATORIO:** Consultar `docs/design-system/` como fuente única de verdad para TODA la implementación visual de la página web.
+
+Este design system contiene:
+- **SPEC.md**: Especificación completa "Kinetic Noir" - filosofía y reglas de diseño
+- **COLORS.md**: Paleta de 30+ colores con tokens CSS (fondo #131313, primario #D32F2F)
+- **TYPOGRAPHY.md**: Sistema tipográfico (Space Grotesk headlines, Inter body)
+- **COMPONENTS.md**: Especificación de componentes (botones, cards, inputs, navbar, footer)
+- **ELEVATION.md**: Sistema de profundidad tonal
+- **DOS_AND_DONTS.md**: Guías visuales de estilo
+
+**Reglas clave del design system:**
+- Bordes de 0px (nunca redondeados)
+- Sin divisores horizontales
+- Gradiente rojo para CTAs principales
+- Sombras "Ambient Glow" (no Material Design)
+- Ghost Border al 15% de opacidad
+
+### Archivos de Referencia Adicionales
 - Animaciones: `AGENTS/01-animaciones.md`
 - Componentes: `AGENTS/02-componentes.md`
 - Colores: `AGENTS/03-colores.md`
