@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&amp;family=Space+Grotesk:wght@300;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline": "#ab8985",
+              "outline-variant": "#5b403d",
+              "surface-container-lowest": "#0e0e0e",
+              "secondary-fixed-dim": "#c7c6c6",
+              "surface-variant": "#353534",
+              "on-error": "#690005",
+              "surface-tint": "#ffb3ac",
+              "secondary": "#c7c6c6",
+              "on-secondary-fixed": "#1b1c1c",
+              "background": "#131313",
+              "surface": "#131313",
+              "on-tertiary": "#2f3131",
+              "primary-fixed-dim": "#ffb3ac",
+              "on-surface": "#e5e2e1",
+              "inverse-on-surface": "#313030",
+              "on-secondary": "#2f3031",
+              "surface-container": "#201f1f",
+              "tertiary-fixed-dim": "#c6c6c7",
+              "primary": "#ffb3ac",
+              "primary-container": "#d32f2f",
+              "on-secondary-container": "#b5b5b5",
+              "on-background": "#e5e2e1",
+              "surface-dim": "#131313",
+              "secondary-container": "#464747",
+              "on-surface-variant": "#e4beba",
+              "error": "#ffb4ab",
+              "on-error-container": "#ffdad6",
+              "surface-container-high": "#2a2a2a",
+              "on-primary-fixed": "#410003",
+              "surface-bright": "#393939",
+              "inverse-surface": "#e5e2e1",
+              "on-tertiary-fixed-variant": "#454747",
+              "surface-container-low": "#1c1b1b",
+              "inverse-primary": "#ba1a20",
+              "tertiary-container": "#6f7070",
+              "on-tertiary-container": "#f5f5f5",
+              "on-secondary-fixed-variant": "#464747",
+              "on-primary-fixed-variant": "#930010",
+              "tertiary": "#c6c6c7",
+              "primary-fixed": "#ffdad6",
+              "tertiary-fixed": "#e2e2e2",
+              "error-container": "#93000a",
+              "on-primary-container": "#fff2f0",
+              "secondary-fixed": "#e3e2e2",
+              "on-tertiary-fixed": "#1a1c1c",
+              "on-primary": "#680008",
+              "surface-container-highest": "#353534"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #ffb3ac 0%, #d32f2f 100%);
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+        }
+        .text-stroke {
+            -webkit-text-stroke: 1px rgba(229, 226, 225, 0.3);
+            color: transparent;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body overflow-x-hidden selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-950/85 backdrop-blur-xl shadow-[0_24px_24px_0_rgba(211,47,47,0.06)] flex justify-between items-center px-6 py-4 max-w-full mx-auto">
+<div class="text-2xl font-black italic text-red-600 tracking-tighter font-['Space_Grotesk'] uppercase">SKELETON BOXING</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-['Space_Grotesk'] uppercase tracking-tighter font-bold text-red-600 border-b-2 border-red-600 pb-1" href="#">ABOUT</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-tighter font-bold text-neutral-400 hover:text-white transition-colors" href="#trainers">TRAINERS</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-tighter font-bold text-neutral-400 hover:text-white transition-colors" href="#disciplines">DISCIPLINES</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-tighter font-bold text-neutral-400 hover:text-white transition-colors" href="#schedule">SCHEDULE</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-tighter font-bold text-neutral-400 hover:text-white transition-colors" href="#location">LOCATION</a>
+</div>
+<button class="bg-primary-container text-on-primary-container font-['Space_Grotesk'] font-bold uppercase tracking-widest px-6 py-2 active:scale-95 duration-200 ease-in-out">
+        JOIN THE RING
+    </button>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 grayscale contrast-125" data-alt="dramatic high contrast black and white photo of a gritty boxing ring under a single spotlight in a dark warehouse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFBXefNLE9mm5vRF8QEjKLuA3QcNiogHqMbIrq518M12wjZdabH5cFxCPitx3Fdm6uzd1nVoMMh-uOAQE9kt8hSD7QdeIq3opzMv6NIT70vZIG7rnOk60nV7vqrqBxAFqn4zIbrCXljfmk97MLM_DNCWR-IsPubMppz8w-hwyEUW8Gjlx3cTFaqiCCSB8XrSjK7048Q4du680DwTIjrS7MXLRjqJKUrtleiDREGtXno8wtzh1wGfgwpAJHgWrgbP1-EswlEoE9RFU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-6xl mx-auto">
+<h1 class="font-headline text-6xl md:text-9xl font-black text-on-surface tracking-tighter leading-none mb-4 italic uppercase">
+                SKELETON <br/>
+<span class="text-primary-container">BOXING CLUB</span>
+</h1>
+<p class="font-headline text-xl md:text-2xl tracking-[0.3em] font-light text-on-surface-variant mb-12 uppercase">
+                DONDE SE FORJAN LOS CAMPEONES
+            </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<button class="kinetic-gradient text-on-primary-fixed font-headline font-bold text-lg px-12 py-5 uppercase tracking-widest hover:brightness-110 transition-all active:scale-95">
+                    JOIN THE RING
+                </button>
+<button class="border border-outline-variant/30 text-on-surface font-headline font-bold text-lg px-12 py-5 uppercase tracking-widest hover:bg-surface-bright transition-all active:scale-95">
+                    VIEW SCHEDULE
+                </button>
+</div>
+</div>
+<!-- Kinetic element -->
+<div class="absolute -bottom-12 -right-12 font-headline text-[20rem] font-black text-stroke opacity-10 select-none pointer-events-none rotate-12">
+            FIGHT
+        </div>
+</section>
+<!-- About Us -->
+<section class="py-24 bg-surface-container-low relative overflow-hidden" id="about">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-32 h-32 bg-primary-container/20 -z-10"></div>
+<img class="w-full grayscale border-l-8 border-primary-container object-cover h-[600px]" data-alt="close-up of a professional boxer's heavily taped hands resting on a leather heavy bag in a dark gym" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjpbqb01yrYiIwYvSlYCAAJ2jNJLaP_ZRajdK_GWCnuXJO2p6sLC2Xh-sS93apkQnO1FfxSd0nK3bruZp9UnwTZ4kk_VN1u_DroCX7hgOX8q1pVdcnu9jsU6ReaDm8ckIicwNu_5XSZF2kRHgf19os-CpZAiAa2hy6pzW8jjcSTUzugdgtewyoA1G4Tc7rSXpu_2QoXn3CE5DOoloE2fEavG1Y3PKTRcAXG8aw7fYB-39lwNUhdnRgkGPAGGO-AJ1I3wLYOqSyEuw"/>
+</div>
+<div class="space-y-8">
+<h2 class="font-headline text-5xl font-black uppercase tracking-tighter">THE <span class="text-primary-container">PHILOSOPHY</span></h2>
+<p class="text-on-surface-variant text-xl leading-relaxed font-light">
+                    This is not a fitness boutique. This is the forge. At Skeleton Boxing Club, we believe that technique is earned through sweat and discipline is forged in the late hours.
+                </p>
+<p class="text-on-surface-variant text-xl leading-relaxed font-light">
+                    We don't just teach you how to punch; we teach you how to think, how to move, and how to remain calm in the eye of the storm. Whether you are a pro or a beginner, the standard remains the same: <span class="text-on-surface font-bold uppercase">No Mercy. No Excuses.</span>
+</p>
+<div class="grid grid-cols-2 gap-8 pt-8 border-t border-outline-variant/20">
+<div>
+<div class="text-4xl font-headline font-black text-primary-container">100%</div>
+<div class="text-xs uppercase tracking-widest text-secondary mt-1">Grit &amp; Commitment</div>
+</div>
+<div>
+<div class="text-4xl font-headline font-black text-primary-container">24/7</div>
+<div class="text-xs uppercase tracking-widest text-secondary mt-1">Champion Mindset</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trainers Section -->
+<section class="py-24 bg-surface-container-lowest" id="trainers">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline text-5xl font-black uppercase tracking-tighter">OUR <span class="text-primary-container">CORNER</span></h2>
+<p class="text-secondary tracking-widest uppercase mt-2">World-class mentors</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0">
+<!-- Trainer 1 -->
+<div class="group relative overflow-hidden bg-surface-container-high border-r border-outline-variant/10">
+<img class="w-full h-[500px] object-cover grayscale transition-transform duration-700 group-hover:scale-105 group-hover:grayscale-0" data-alt="moody black and white portrait of a tough boxing trainer with a whistle around his neck and intense gaze" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWDucDbQ7Yz8QT8vnGCOn4rXVFpdDSTB4aR4S6VlXJnhsvOe8iOZFNOti8J7huTb7q2-fe5AM6sm4u0T45Zd5YS1wASqFCdco6pTc8FJcehcMd_oDwrhns6-8p3zK1_XBfQpPSX3mqtpMiCgtqTSZsVK7tNvPotW_dTFl_ERzpGxeoPVpA8LE7aJhQKN3ZsGWhKcYmNIaAwTSiAUiX6pjAdJSkLkLxY3GLoab9BESLY_rWWvl3HnV_oAVQbOWg83xsQ6jfYeAzGZU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<h3 class="font-headline text-3xl font-black uppercase text-white">MARCUS 'TANK' VANCE</h3>
+<p class="text-primary-container font-bold tracking-widest uppercase text-sm mb-4">Boxing Specialist</p>
+<div class="h-1 w-0 group-hover:w-full bg-primary-container transition-all duration-500"></div>
+</div>
+</div>
+<!-- Trainer 2 -->
+<div class="group relative overflow-hidden bg-surface-container-high border-r border-outline-variant/10">
+<img class="w-full h-[500px] object-cover grayscale transition-transform duration-700 group-hover:scale-105 group-hover:grayscale-0" data-alt="black and white photo of a female fitness coach in a boxing gym showing determination" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaXbgj3vmnnoLafCt5gJhG7u2b748tI9W-2Q_VyaEyzr0EmGj9_bhAA3IB9sVn68gcv_-R3SLfQc_48VXmZSkkh8o6xavKXvG7_BibnhkT9veZt3oxXRyngDsyv9yts_3uTlxMB7qX54anYj7p9O9G5idIdpkmibTCUnagmtD-DrPQEpYiRQKMZ1HJSsvmZ2ZYqfNZGEM1W-1ZjAW712dFTF9BZ8rAbsR_7Ci-7yxOJnfWxY1mHWDxUTHs2g9jOhkH_c9MrxFSWEs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<h3 class="font-headline text-3xl font-black uppercase text-white">ELENA RODRIGUEZ</h3>
+<p class="text-primary-container font-bold tracking-widest uppercase text-sm mb-4">Functional Coach</p>
+<div class="h-1 w-0 group-hover:w-full bg-primary-container transition-all duration-500"></div>
+</div>
+</div>
+<!-- Trainer 3 -->
+<div class="group relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-[500px] object-cover grayscale transition-transform duration-700 group-hover:scale-105 group-hover:grayscale-0" data-alt="dramatic portrait of an older veteran boxing trainer in a sweatshirt in a dimly lit gym" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlEVLFO9MWUVhtdK0TcSuD4T1XmDRwkN4lZ89pvIg09whKKS0p8x4WybYluDy6Hth_7Pqq3KoIGCtBHSA9oigw5KRaYoSuZBrBUN6xPWkD4l6gdhLJS-AAmLUTOQF6-DHsCph7enALoLW99wHK8Kv7t5nifQMPwUrRzZwOxkquSicmpwIusqpQWuYqPjqzhSm9Z9iGo43Xa_RTiUfF1dwAk5yC87wIWBNuO7KxJKdh2N8IPxwqSCTGJWS-xfSxddZ-bVFzHtG5Rn4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<h3 class="font-headline text-3xl font-black uppercase text-white">VICTOR 'THE AXE'</h3>
+<p class="text-primary-container font-bold tracking-widest uppercase text-sm mb-4">Competition Team Lead</p>
+<div class="h-1 w-0 group-hover:w-full bg-primary-container transition-all duration-500"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Disciplines Section -->
+<section class="py-24 bg-surface relative" id="disciplines">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="font-headline text-6xl font-black uppercase tracking-tighter italic">CHOOSE YOUR <span class="text-primary-container underline decoration-8 underline-offset-8">BATTLE</span></h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Discipline 1 -->
+<div class="bg-surface-container-high p-12 relative group hover:bg-surface-container-highest transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-primary-container text-6xl mb-8" data-icon="sports_boxing">sports_mma</span>
+<h4 class="font-headline text-3xl font-bold uppercase mb-4">BOXING</h4>
+<p class="text-on-surface-variant mb-8">From fundamentals to advanced technical sparring. Master the sweet science.</p>
+<div class="flex items-center gap-2 text-primary-container font-bold tracking-widest uppercase text-sm">
+                        LEARN MORE <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+<div class="absolute top-0 right-0 p-4 font-headline text-4xl text-outline-variant/20 font-black">01</div>
+</div>
+<!-- Discipline 2 -->
+<div class="bg-surface-container-high p-12 relative group hover:bg-surface-container-highest transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-primary-container text-6xl mb-8" data-icon="fitness_center">fitness_center</span>
+<h4 class="font-headline text-3xl font-bold uppercase mb-4">FUNCTIONAL</h4>
+<p class="text-on-surface-variant mb-8">High-intensity training designed to build explosive power and endurance.</p>
+<div class="flex items-center gap-2 text-primary-container font-bold tracking-widest uppercase text-sm">
+                        LEARN MORE <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+<div class="absolute top-0 right-0 p-4 font-headline text-4xl text-outline-variant/20 font-black">02</div>
+</div>
+<!-- Discipline 3 -->
+<div class="bg-surface-container-high p-12 relative group hover:bg-surface-container-highest transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-primary-container text-6xl mb-8" data-icon="military_tech">military_tech</span>
+<h4 class="font-headline text-3xl font-bold uppercase mb-4">COMPETITION</h4>
+<p class="text-on-surface-variant mb-8">Intensive preparation for amateur and professional bouts. For the elite only.</p>
+<div class="flex items-center gap-2 text-primary-container font-bold tracking-widest uppercase text-sm">
+                        LEARN MORE <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+<div class="absolute top-0 right-0 p-4 font-headline text-4xl text-outline-variant/20 font-black">03</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-24 bg-surface-container-lowest overflow-hidden relative" id="testimonials">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary-container to-transparent opacity-30"></div>
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-20 flex flex-col items-start">
+<h2 class="font-headline text-5xl md:text-7xl font-black uppercase tracking-tighter leading-none italic mb-4">
+                    TESTIMONIOS DE <br/>
+<span class="text-primary-container">ALUMNOS</span>
+</h2>
+<div class="w-32 h-2 bg-primary-container"></div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Testimonial 1 -->
+<div class="relative p-8 border border-outline-variant/10 bg-surface-container-low hover:border-primary-container transition-colors duration-300">
+<div class="absolute -top-4 -left-2 text-6xl font-headline font-black text-primary-container/20 opacity-50">"</div>
+<div class="relative z-10">
+<p class="text-xl italic font-light leading-relaxed text-on-surface mb-8">
+                            Entrar en este club cambió mi vida. No es solo el entrenamiento físico, es la mentalidad que Marcus te inculca desde el primer día. Disciplina pura.
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-[2px] bg-primary-container"></div>
+<span class="font-headline font-bold uppercase tracking-widest text-sm text-primary-container">Javier M.</span>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="relative p-8 border border-outline-variant/10 bg-surface-container-low hover:border-primary-container transition-colors duration-300">
+<div class="absolute -top-4 -left-2 text-6xl font-headline font-black text-primary-container/20 opacity-50">"</div>
+<div class="relative z-10">
+<p class="text-xl italic font-light leading-relaxed text-on-surface mb-8">
+                            Buscaba intensidad y encontré mi segundo hogar. Elena te empuja al límite y luego un poco más. Salgo de cada sesión sintiéndome invencible.
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-[2px] bg-primary-container"></div>
+<span class="font-headline font-bold uppercase tracking-widest text-sm text-primary-container">Sonia R.</span>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="relative p-8 border border-outline-variant/10 bg-surface-container-low hover:border-primary-container transition-colors duration-300">
+<div class="absolute -top-4 -left-2 text-6xl font-headline font-black text-primary-container/20 opacity-50">"</div>
+<div class="relative z-10">
+<p class="text-xl italic font-light leading-relaxed text-on-surface mb-8">
+                            El nivel técnico aquí es incomparable. En Skeleton no se viene a jugar, se viene a aprender el arte del boxeo de la mano de los mejores.
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-[2px] bg-primary-container"></div>
+<span class="font-headline font-bold uppercase tracking-widest text-sm text-primary-container">Carlos G.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Brutalist Background Text -->
+<div class="absolute -right-20 bottom-10 font-headline text-[15rem] font-black text-stroke opacity-5 pointer-events-none select-none -rotate-6">
+                VOICE
+            </div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-24 bg-surface relative overflow-hidden" id="faq">
+<div class="max-w-4xl mx-auto px-6">
+<div class="mb-16">
+<h2 class="font-headline text-5xl md:text-7xl font-black uppercase tracking-tighter italic leading-none">
+                PREGUNTAS <br/>
+<span class="text-primary-container">FRECUENTES</span>
+</h2>
+</div>
+<div class="space-y-4">
+<!-- FAQ Item 1 -->
+<details class="group bg-surface-container-low border-l-4 border-outline-variant/30 open:border-primary-container transition-all duration-300">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<span class="font-headline text-xl md:text-2xl font-bold uppercase tracking-tight">¿Necesito experiencia previa?</span>
+<span class="material-symbols-outlined text-primary-container group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant font-light text-lg leading-relaxed">
+                    No. En Skeleton Boxing Club forjamos a todos desde cero. Tenemos clases específicas de "Beginners Forge" donde aprenderás los fundamentos básicos, la guardia y el movimiento antes de subir el nivel.
+                </div>
+</details>
+<!-- FAQ Item 2 -->
+<details class="group bg-surface-container-low border-l-4 border-outline-variant/30 open:border-primary-container transition-all duration-300">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<span class="font-headline text-xl md:text-2xl font-bold uppercase tracking-tight">¿Qué equipo debo llevar el primer día?</span>
+<span class="material-symbols-outlined text-primary-container group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant font-light text-lg leading-relaxed">
+                    Para tu primera clase solo necesitas ropa deportiva cómoda, zapatillas de deporte y una botella de agua. Nosotros te prestaremos guantes para la sesión de prueba, aunque recomendamos adquirir vendas propias por higiene desde el inicio.
+                </div>
+</details>
+<!-- FAQ Item 3 -->
+<details class="group bg-surface-container-low border-l-4 border-outline-variant/30 open:border-primary-container transition-all duration-300">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<span class="font-headline text-xl md:text-2xl font-bold uppercase tracking-tight">¿Hay clases para todos los niveles?</span>
+<span class="material-symbols-outlined text-primary-container group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant font-light text-lg leading-relaxed">
+                    Absolutamente. Dividimos nuestras sesiones en técnica para principiantes, entrenamiento funcional de alta intensidad y el equipo de competición. Sea cual sea tu objetivo, hay un lugar para ti en el ring.
+                </div>
+</details>
+<!-- FAQ Item 4 -->
+<details class="group bg-surface-container-low border-l-4 border-outline-variant/30 open:border-primary-container transition-all duration-300">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<span class="font-headline text-xl md:text-2xl font-bold uppercase tracking-tight">¿Cómo puedo inscribirme?</span>
+<span class="material-symbols-outlined text-primary-container group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant font-light text-lg leading-relaxed">
+                    Puedes pulsar el botón "JOIN THE RING" en esta web para enviarnos tus datos o visitarnos directamente en nuestro centro en Madrid. No hay cuotas de inscripción ocultas, solo compromiso y sudor.
+                </div>
+</details>
+</div>
+</div>
+<!-- Decorative background text -->
+<div class="absolute -left-10 top-1/2 -translate-y-1/2 font-headline text-[12rem] font-black text-stroke opacity-5 pointer-events-none select-none rotate-90">
+            RULES
+        </div>
+</section>
+<!-- Location & Schedule -->
+<section class="py-24 bg-surface-container-low" id="schedule">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-3 gap-16">
+<!-- Schedule Table -->
+<div class="lg:col-span-2 space-y-8">
+<h2 class="font-headline text-5xl font-black uppercase tracking-tighter">WEEKLY <span class="text-primary-container">ROSTER</span></h2>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b-2 border-primary-container">
+<th class="py-4 font-headline font-bold uppercase tracking-widest text-sm">TIME</th>
+<th class="py-4 font-headline font-bold uppercase tracking-widest text-sm">MON/WED/FRI</th>
+<th class="py-4 font-headline font-bold uppercase tracking-widest text-sm">TUE/THU</th>
+<th class="py-4 font-headline font-bold uppercase tracking-widest text-sm">SAT</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr>
+<td class="py-6 font-headline font-bold text-primary-container">06:00 - 08:00</td>
+<td class="py-6 text-sm uppercase">Early Heavy Hitters</td>
+<td class="py-6 text-sm uppercase">Conditioning</td>
+<td class="py-6 text-sm uppercase">Open Mat</td>
+</tr>
+<tr>
+<td class="py-6 font-headline font-bold text-primary-container">12:00 - 14:00</td>
+<td class="py-6 text-sm uppercase">Technical Boxing</td>
+<td class="py-6 text-sm uppercase">Pro Team only</td>
+<td class="py-6 text-sm uppercase">Sparring</td>
+</tr>
+<tr class="bg-surface-container-high/50">
+<td class="py-6 font-headline font-bold text-primary-container">17:00 - 19:00</td>
+<td class="py-6 text-sm uppercase font-bold">Main Event Boxing</td>
+<td class="py-6 text-sm uppercase font-bold">Explosive Power</td>
+<td class="py-6 text-sm uppercase text-secondary">Closed</td>
+</tr>
+<tr>
+<td class="py-6 font-headline font-bold text-primary-container">19:00 - 21:00</td>
+<td class="py-6 text-sm uppercase">Beginners Forge</td>
+<td class="py-6 text-sm uppercase">Boxing Drills</td>
+<td class="py-6 text-sm uppercase text-secondary">Closed</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Location Sidebar -->
+<div class="space-y-8 bg-surface-container-high p-10 flex flex-col justify-between" id="location">
+<div>
+<h2 class="font-headline text-4xl font-black uppercase mb-6">THE <span class="text-primary-container">RING</span></h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary-container" data-icon="location_on">location_on</span>
+<div>
+<p class="font-bold uppercase text-sm mb-1 tracking-widest">ADDRESS</p>
+<p class="text-on-surface-variant font-light">Calle del Acero 12, Polígono Industrial <br/>Madrid, Spain</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary-container" data-icon="call">call</span>
+<div>
+<p class="font-bold uppercase text-sm mb-1 tracking-widest">CONTACT</p>
+<p class="text-on-surface-variant font-light">+34 912 345 678<br/>fight@skeletonboxing.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-48 w-full grayscale contrast-125 brightness-50 mt-8 relative group overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="abstract stylized black and white map of an urban district with highlighted red dot marking the location" data-location="Madrid" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL_8C1-JjTJ7aBaW9gWglNhdN57Fh7tBfjWbGzzFNAv0GL6FSlb2eXaZkwP-RvWZOuWaiSQBrQ2NWBnLPNf0xTEp6MMuCEMMnJz-fEFhZQtydZtIGmtTYQ2FWomdsnlswuwUMcSaC4GvR5JunpXSbrlwjlRXQaUQaGoKM3ZO74-uQlrbTF_yFySv1f7zOt9jvHXw3sa07m4AC99nOQParfMfVJq8i50DwxmWSUL9Mq-zm8OJ44EjZ-co0WOPfpmRBLTOkhh-U57qs"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary-container w-4 h-4 rounded-full animate-ping"></div>
+<div class="bg-primary-container w-3 h-3 rounded-full absolute"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-950 flex flex-col md:flex-row justify-between items-center px-8 py-12 gap-6 w-full rounded-none border-t border-red-900/15">
+<div class="text-xl font-black text-white font-headline tracking-tighter italic">SKELETON BOXING</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Inter'] text-xs tracking-widest uppercase text-neutral-500 hover:text-red-600 transition-opacity hover:underline decoration-red-600 decoration-2 underline-offset-4" href="#">PRIVACY POLICY</a>
+<a class="font-['Inter'] text-xs tracking-widest uppercase text-neutral-500 hover:text-red-600 transition-opacity hover:underline decoration-red-600 decoration-2 underline-offset-4" href="#">TERMS OF SERVICE</a>
+<a class="font-['Inter'] text-xs tracking-widest uppercase text-neutral-500 hover:text-red-600 transition-opacity hover:underline decoration-red-600 decoration-2 underline-offset-4" href="#">CONTACT</a>
+<a class="font-['Inter'] text-xs tracking-widest uppercase text-neutral-500 hover:text-red-600 transition-opacity hover:underline decoration-red-600 decoration-2 underline-offset-4" href="#">INSTAGRAM</a>
+<a class="font-['Inter'] text-xs tracking-widest uppercase text-neutral-500 hover:text-red-600 transition-opacity hover:underline decoration-red-600 decoration-2 underline-offset-4" href="#">YOUTUBE</a>
+</div>
+<div class="font-['Inter'] text-xs tracking-widest uppercase text-neutral-500">
+        ©2024 SKELETON BOXING CLUB. NO MERCY.
+    </div>
+</footer>
+</body></html>

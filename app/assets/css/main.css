@@ -1,18 +1,41 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
 
-@theme static {
-  --font-sans: 'Public Sans', sans-serif;
+:root {
+  color-scheme: dark;
 
-  --color-green-50: #EFFDF5;
-  --color-green-100: #D9FBE8;
-  --color-green-200: #B3F5D1;
-  --color-green-300: #75EDAE;
-  --color-green-400: #00DC82;
-  --color-green-500: #00C16A;
-  --color-green-600: #00A155;
-  --color-green-700: #007F45;
-  --color-green-800: #016538;
-  --color-green-900: #0A5331;
-  --color-green-950: #052E16;
+  --ui-primary: #D32F2F;
+  --ui-primary-50:  #fbe9e9;
+  --ui-primary-100: #f4c7c7;
+  --ui-primary-200: #eea5a5;
+  --ui-primary-300: #e78383;
+  --ui-primary-400: #e06161;
+  --ui-primary-500: #d93f3f;
+  --ui-primary-600: #D32F2F;
+  --ui-primary-700: #b72a2a;
+  --ui-primary-800: #9b2424;
+  --ui-primary-900: #7f1e1e;
+
+  --ui-gray: #8E8E8E;
+  --ui-gray-50:  #f5f5f5;
+  --ui-gray-100: #e5e5e5;
+  --ui-gray-200: #d4d4d4;
+  --ui-gray-300: #bfbfbf;
+  --ui-gray-400: #a6a6a6;
+  --ui-gray-500: #8E8E8E;
+  --ui-gray-600: #7a7a7a;
+  --ui-gray-700: #666666;
+  --ui-gray-800: #525252;
+  --ui-gray-900: #3f3f3f;
+
+  --ui-bg: #121212;
+  --ui-bg-muted: #1a1a1a;
+  --ui-bg-elevated: #202020;
+
+  --ui-text: #ffffff;
+  --ui-text-muted: #a1a1a1;
+
+  --ui-border: #2a2a2a;
+
+  --ui-color-neutral: #F0F0F0;
 }

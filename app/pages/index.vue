@@ -3,6 +3,6 @@
 
 <template>
   <div>
-    <h1>Hola mundo!</h1>
+    <UButton color="warning">Button</UButton>
   </div>
 </template>
